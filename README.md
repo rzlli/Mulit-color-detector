@@ -1,4 +1,4 @@
-# OpenCV Multi Color Detection Task
+# OpenCV Multi Color Detection
 
 ## Task Implementation:
 This project uses OpenCV to perform real time multi color detection through the laptop webcam.
